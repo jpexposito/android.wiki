@@ -68,4 +68,7 @@ Un receptor de anuncios recibe anuncios broadcast y reacciona ante ellos. Los an
 
 En muchas ocasiones las aplicaciones instaladas en un terminal Android necesitan compartir información. Android define un mecanismo estándar para que las aplicaciones puedan compartir datos sin necesidad de comprometer la seguridad del sistema de ficheros. Con este mecanismo podremos acceder a datos de otras aplicaciones, como la lista de contactos, o proporcionar datos a otras aplicaciones.
 
+## Referencias
+- [Componentes fundamentales en Android](https://developer.android.com/guide/components/fundamentals)
+
 </div>
