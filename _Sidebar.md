@@ -2,4 +2,5 @@
 - [Instalación y Aspectos Fundamentales](Instalación-y-aspectos-fundamentales-del-IDE).
 - [Flujo de Trabajo](Flujo-de-trabajo).
 - [Creando un proyecto](Creando-un-Proyecto).
+- [Componentes clave en una aplicación](Componentes-de-una-aplicación).
 - [Buenas prácticas en Android](Buenas-prácticas-en-Android).
