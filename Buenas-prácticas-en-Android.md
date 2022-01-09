@@ -1,7 +1,5 @@
 <div align="justify">
 
-# Buenas prácticas de desarrollo Android
-
 <div align="center">
   <img src="https://1.bp.blogspot.com/-vbGHRadl6jc/VBI0kb261xI/AAAAAAAANSI/jMRG7i1Mu5MdfxmGRwNj9l3yG0JbZUWIgCPcBGAYYCw/s1600/bugtroidlogo.png" >
 </div>
