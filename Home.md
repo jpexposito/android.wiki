@@ -3,7 +3,7 @@
 # Construyendo con Android
 
 <div align="center">
-  <img src="https://i1.wp.com/digitalpolicylaw.com/wp-content/uploads/2021/09/dplnews_androidios_vr070921.jpeg?w=1200&ssl=1" width="600px" >
+  <img src="https://s1.eestatic.com/2015/01/09/elandroidelibre/el_androide_libre_2010336_179658528_1706x960.jpg" width="600px" >
 </div>
 
 ## Introducción
