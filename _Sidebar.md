@@ -3,4 +3,6 @@
 - [Flujo de Trabajo](Flujo-de-trabajo).
 - [Creando un proyecto](Creando-un-Proyecto).
 - [Componentes clave en una aplicación](Componentes-de-una-aplicación).
+- [Diseño y trabajo con la interfaz](Diseño-interfaz-android).
+- [Fuentes de Datos](Fuentes-de-Datos).
 - [Buenas prácticas en Android](Buenas-prácticas-en-Android).
