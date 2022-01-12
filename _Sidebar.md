@@ -5,4 +5,6 @@
 - [Componentes clave en una aplicación](Componentes-de-una-aplicación).
 - [Diseño y trabajo con la interfaz](Diseño-interfaz-android).
 - [Fuentes de Datos](Fuentes-de-Datos).
+  - [Trabajando con BBDD](Trabajando-con-BBDD).
+  - [Trabajando con Servicios REST](Trabajando-con-servicios-REST).
 - [Buenas prácticas en Android](Buenas-prácticas-en-Android).
