@@ -307,5 +307,6 @@ public void getUsersList(){
 ## Referencias
   - [Trabajar con Rest en Android](https://developer.android.com/training/basics/network-ops/connecting).
   - [Crud con Retrofit2](https://www.jackrutorial.com/2018/06/retrofit-2-crud-android-example.html).
+  - [Ejemplo de implementación de la arquitectura Rest](https://github.com/jpexposito/android-examples/tree/main/usuarios-restapi).
 
 </div>
