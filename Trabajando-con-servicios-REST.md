@@ -294,6 +294,15 @@ public void getUsersList(){
     }
 ```
 
+### Estructura de paquetes
+
+  La estructura de paquetes para realizar este pequeño ejemplo, teniendo en cuenta que primero pondremos nuestro packege "paqueId" en el momento de la definición de la solución, es el siguiente:
+  - {paqueId}.model. Donde estará la clase que será el modelo. __(User.java)__.
+  - {paqueId}.activity. Donde se alojan todos los activity de la app.
+  - {paqueId}.adapter. Donde se alojan todos los adapter de la app.
+  - {paqueId}.network. Donde se alojan todos las conexiones a los servicios rest de la app.
+
+
 
 ## Referencias
   - [Trabajar con Rest en Android](https://developer.android.com/training/basics/network-ops/connecting).
