@@ -302,6 +302,9 @@ public void getUsersList(){
   - {paqueId}.adapter. Donde se alojan todos los adapter de la app.
   - {paqueId}.network. Donde se alojan todos las conexiones a los servicios rest de la app.
 
+### Servicio Rest
+  
+  Para realizar las pruebas pertinentes puedes descargar el servicio rest que se encuentra en el siguiente [enlace](https://github.com/jpexposito/spring-boot-persistence-h2/).
 
 
 ## Referencias
