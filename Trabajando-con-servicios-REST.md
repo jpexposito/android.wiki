@@ -77,7 +77,7 @@ InputStream responseBody = myConnection.getInputStream();
 
 #### build.gradle
 
-```json
+```gradle
   dependencies {
       "__comment": "dejar las dependencias anteriores"
       implementation 'com.squareup.retrofit2:retrofit:2.4.0'
